@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>បណ្ដុំហ្គេមកម្សាន្ត</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MADTING-CLONE</div>
+        <nav>
+            <ul>
+                <li><a href="#">ទំព័រដើម</a></li>
+                <li><a href="#">ហ្គេម</a></li>
+                <li><a href="#">ចុះឈ្មោះ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-banner">
+        <div class="banner-content">
+            <h1>ស្វាគមន៍មកកាន់ពិភពកម្សាន្ត</h1>
+            <p>រីករាយជាមួយហ្គេមថ្មីៗជារៀងរាល់ថ្ងៃ</p>
+        </div>
+    </section>
+
+    <main>
+        <h2 class="section-title">ហ្គេមពេញនិយម</h2>
+        <div class="game-container">
+            <div class="game-card">
+                <img src="https://via.placeholder.com/150" alt="Game 1">
+                <h3>ហ្គេមបាញ់ត្រី</h3>
+                <button>លេងឥឡូវនេះ</button>
+            </div>
+            <div class="game-card">
+                <img src="https://via.placeholder.com/150" alt="Game 2">
+                <h3>ស្លត់ម៉ាស៊ីន</h3>
+                <button>លេងឥឡូវនេះ</button>
+            </div>
+            <div class="game-card">
+                <img src="https://via.placeholder.com/150" alt="Game 3">
+                <h3>បាការ៉ាត់</h3>
+                <button>លេងឥឡូវនេះ</button>
+            </div>
+            <div class="game-card">
+                <img src="https://via.placeholder.com/150" alt="Game 4">
+                <h3>បាល់ទាត់</h3>
+                <button>លេងឥឡូវនេះ</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
